@@ -1,7 +1,9 @@
 # Prashanth Kalaga
 
-**Senior Software Engineer** · 14 years in the software industry  
+**Senior Software Engineer at Microsoft** · 14+ years in the software industry  
 Architecture · Full-Stack Systems · Developer Tooling & CI/CD · India
+
+**[Resume, Portfolio & Engineering Notes → pkalaga.github.io](https://pkalaga.github.io)**
 
 ---
 
