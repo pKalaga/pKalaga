@@ -1,6 +1,6 @@
 # Prashanth Kalaga
 
-**Senior Software Engineer** · 15+ years in the software industry  
+**Senior Software Engineer** · 14 years in the software industry  
 Architecture · Full-Stack Systems · Developer Tooling & CI/CD · India
 
 ---
