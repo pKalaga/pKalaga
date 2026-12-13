@@ -4,7 +4,7 @@
 
 I build tools that let AI agents work with enterprise data without bypassing user permissions. I also work on the systems those tools depend on: web performance, API design, and reliable data processing.
 
-[Portfolio & engineering notes](https://pkalaga.github.io) · [Resumes](resume/) · [LinkedIn](https://www.linkedin.com/in/prashanth-kalaga-8b046636/)
+[Portfolio & engineering notes](https://pkalaga.github.io) · [Interactive resume](https://pkalaga.github.io/resume/) · [Resume downloads](resume/) · [LinkedIn](https://www.linkedin.com/in/prashanth-kalaga-8b046636/)
 
 ## Selected Engineering Work
 
