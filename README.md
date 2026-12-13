@@ -5,6 +5,8 @@ Architecture · Full-Stack Systems · Developer Tooling & CI/CD · India
 
 **[Resume, Portfolio & Engineering Notes → pkalaga.github.io](https://pkalaga.github.io)**
 
+**[Resume downloads → Platform & AI or AI Agents](resume/)**
+
 ---
 
 ### Focus
