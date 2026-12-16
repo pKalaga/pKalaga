@@ -4,7 +4,7 @@ Senior Software Engineer | AI Agents & Enterprise Platforms
 
 Hyderabad, India
 
-[LinkedIn](https://www.linkedin.com/in/prashanth-kalaga-8b046636/) · [GitHub](https://github.com/pKalaga)
+[LinkedIn](https://www.linkedin.com/in/prashanth-kalaga) · [GitHub](https://github.com/pKalaga)
 
 ## Experience
 
