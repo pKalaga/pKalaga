@@ -4,7 +4,7 @@ Senior Software Engineer | Platform Engineering & AI Systems
 
 Hyderabad, India
 
-[LinkedIn](https://www.linkedin.com/in/prashanth-kalaga) · [GitHub](https://github.com/pKalaga)
+[prashanth.kalaga@gmail.com](mailto:prashanth.kalaga@gmail.com) · [+91-8977129242](tel:+918977129242) · [LinkedIn](https://www.linkedin.com/in/prashanth-kalaga) · [GitHub](https://github.com/pKalaga)
 
 ## Experience
 
@@ -12,45 +12,39 @@ Hyderabad, India
 
 *Senior Software Engineer - SharePoint & Microsoft Lists* · Hyderabad, India · Feb 2018 – Present
 
+*Joined as Software Engineer II; promoted in 2021 and 2024.*
+
 #### AI Product Engineering
 
-*Tools:* SharePoint Copilot, Model Context Protocol (MCP), programmatic tool calling, hybrid retrieval
+*Tools:* SharePoint Copilot, Model Context Protocol (MCP), shared agent tool framework, TypeScript, Zod, programmatic tool calling, hybrid retrieval, coding-agent harnesses
 
-- Shipped **SharePoint MCP tools** and built reusable capabilities across Copilot and MCP for list attachments, view formatting, and form authoring.
+- Shipped **SharePoint MCP tools** with TypeScript contracts and Zod input schemas, and built reusable capabilities across Copilot and MCP for list attachments, view formatting, and form authoring.
 - Built list generation and Q&A in Lists Copilot. Answers cited source rows and used only records the user could access.
-
-#### AI Developer Productivity
-
-*Tools:* Coding-agent harnesses, lint and pre-commit checks, pre-push review
-
-- Moved lint checks, repository guidance, and review before the push so coding agents could fix issues before opening a pull request.
+- Moved lint checks, repository guidance, and pre-push review earlier in the workflow so coding agents fix issues before opening a pull request.
 
 #### List Item Attachments
 
 *Tools:* Shared data services, batched REST reads
 
-- Increased the number of list items whose attachments could be fetched in one call by batching reads. Built a shared service for existing upload workflows and new list features.
+- Raised the attachment retrieval limit from **20 to 100 list items per tool call** by batching reads. Built a shared service for existing upload workflows and new list features.
 - Enabled agents to answer questions from attachments and link to source files. Users could approve saving generated files to a list item.
 
 #### Forms for Lists · 2023 – 2024
 
 *Tools:* React, TypeScript, C#, .NET Core, SharePoint sharing, Outlook and Teams notifications
 
-- Led the design and launch of Forms for Lists. Designed a respondent role that let users submit and edit their own responses without broader list access.
-- Linked responses to their source forms and notified form owners through Outlook and Teams.
+- Led the design and launch of Forms for Lists, serving **20M monthly active users**. Designed a respondent role that let users submit and edit their own responses without broader list access.
+- Linked responses to their source forms and notified form owners through Outlook and Teams. Another team extended the feature for document-linked forms.
 
 #### Engineering Practices
 
-*Tools:* Modular UI, Webpack, performance telemetry, Kusto
+*Tools:* Code-split modular UI, Webpack, progressive app bootstrapping, scoped dependency injection, Azure Data Explorer (KQL), service telemetry & alerting
 
-- *Page-load optimization:* Helped the team reduce slow Lists renders. Split formatting, calendar, and Kanban code into separate bundles, measured the effect on load time, and fetched optional code without blocking startup.
-- *Evals and testing:* Found inconsistent tool inputs across prompt phrasings for attachment Q&A, formatting, and form authoring. Used the findings to refine prompts, error messages, and runtime behavior. Added TypeScript/C# parity tests for attachment retrieval.
+- *Page-load optimization:* Helped the team cut P95 Lists render time from **4.5s to under 2s**. Migrated formatting, calendar, and Kanban views to lazy-loaded modular bundles with before-and-after load checks, and preloaded formatter and command-bar bundles without blocking startup.
+- *Evals and testing:* Built Python and TypeScript eval harnesses to catch inconsistent tool inputs across prompt phrasings for attachment Q&A, formatting, and form authoring, refining prompts, error messages, and runtime behavior. Added TypeScript/C# parity tests for attachment retrieval.
 - *API versioning:* Designed versioned REST and event APIs with throttling and tenant quotas. Led contract reviews with partner teams.
-- *Observability:* Diagnosed production failures and latency regressions. Added telemetry that distinguished failed attachment requests from missing optional file details.
-
-#### Mentoring
-
-- Coached engineers on system design, reliability, and incident response.
+- *Observability:* Diagnosed production failures and latency regressions. Added attachment-read telemetry that distinguished failed requests from missing optional file details.
+- *Mentoring:* Coached engineers on system design, reliability, and incident response.
 
 ### Blue Yonder (formerly JDA Software)
 
@@ -88,9 +82,9 @@ Hyderabad, India
 
 ## Technical Skills
 
-- **Platform and cloud:** Distributed systems, REST APIs, event-driven processing, Google Cloud, BigQuery, Kafka, RabbitMQ, MongoDB, Redis.
+- **Platform and cloud:** Distributed systems, REST APIs, event-driven processing, Google Cloud, BigQuery, Azure Data Explorer (KQL), Kafka, RabbitMQ, MongoDB, Redis.
 - **Languages and frameworks:** TypeScript, JavaScript, Python, C#, Java, SQL, React, .NET Core, Node.js.
-- **Applied AI and developer tooling:** MCP, agent tool calling, hybrid retrieval, LLM evals, lint and pre-commit checks, pre-push review, repository-specific agent skills.
+- **Applied AI and developer tooling:** MCP, Zod, agent tool calling, hybrid retrieval, LLM evals, lint and pre-commit checks, pre-push review, repository-specific agent skills.
 
 ## Education
 
